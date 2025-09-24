@@ -12,6 +12,7 @@ class _HomeScreenState extends State<HomeScreen> {
   List<String> list = [];
   var value = "";
   var deleteIndex = -1;
+  
   @override
   void initState() {
     load();
